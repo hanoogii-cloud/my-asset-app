@@ -51,7 +51,7 @@ DEFAULT_ASSETS = [
     {"symbol": "PLTR", "count": 20},
     {"symbol": "ANT", "count": 10},
 #    {"symbol": "GOOGL", "count": 10},
-    {"symbol": "005935", "count": 50},
+    {"symbol": "005935", "count": 45},
 #    {"symbol": "005930", "count": 20} 
 ]
 
