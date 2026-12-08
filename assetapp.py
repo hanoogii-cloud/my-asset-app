@@ -48,8 +48,8 @@ DEFAULT_ASSETS = [
     {"symbol": "ETH", "count": 3.5},
     {"symbol": "TSLA", "count": 34},
     {"symbol": "SPCX", "count": 55},
-    {"symbol": "PLTR", "count": 15},
-    {"symbol": "ANT", "count": 10},
+    {"symbol": "PLTR", "count": 10},
+    {"symbol": "ANT", "count": 20},
 #    {"symbol": "GOOGL", "count": 10},
     {"symbol": "005935", "count": 45},
 #    {"symbol": "005930", "count": 20} 
