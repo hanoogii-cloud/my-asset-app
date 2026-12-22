@@ -46,7 +46,7 @@ def get_naver_stock_name(symbol):
 DEFAULT_ASSETS = [
     {"symbol": "BTC", "count": 0.23},
     {"symbol": "ETH", "count": 3.5},
-    {"symbol": "TSLA", "count": 33},
+    {"symbol": "TSLA", "count": 32},
     {"symbol": "SPCX", "count": 50},
     {"symbol": "PLTR", "count": 10},
     {"symbol": "ANT", "count": 20},
